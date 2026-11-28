@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" role="img" aria-label="Profile photo placeholder">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#3a3a3a" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="600" fill="#1a1a1a"/>
+  <rect width="480" height="600" fill="url(#grid)"/>
+  <rect x="24" y="24" width="432" height="552" fill="none" stroke="#c96f2e" stroke-width="2"/>
+  <rect x="36" y="36" width="408" height="528" fill="none" stroke="#4a4a4a" stroke-width="1"/>
+  <!-- Corner marks -->
+  <g stroke="#c96f2e" stroke-width="3">
+    <path d="M24 64V24h40M456 24h-40M456 576v40h-40M24 576v-40h40" fill="none"/>
+  </g>
+  <!-- Monogram -->
+  <text x="240" y="290" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="140" font-weight="700" fill="#e8e0d0" letter-spacing="8">RC</text>
+  <text x="240" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#c96f2e" letter-spacing="6">PROFILE PHOTO</text>
+  <line x1="140" y1="380" x2="340" y2="380" stroke="#4a4a4a" stroke-width="1"/>
+  <text x="240" y="420" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#8a8a8a" letter-spacing="3">REYMAN COLOSO JR.</text>
+  <text x="240" y="445" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8a8a8a" letter-spacing="2">BSIT — 2ND YEAR</text>
+</svg>
